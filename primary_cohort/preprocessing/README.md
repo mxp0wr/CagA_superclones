@@ -8,7 +8,9 @@ reactions: `HP_TCR1` = stomach, `HP_TCR2` = intestine, `HP_TCR3` = colon,
 
 ## Run order
 
-Run every notebook from its own folder; all paths are relative to the repository root.
+Run every notebook from its own folder. The paths inside the notebooks are written
+relative to the notebook's own folder and resolve to `data/` and `output/` at the
+repository root.
 Data is read from and written to `data/primary_cohort/`, figures go to
 `output/primary_cohort/`.
 
