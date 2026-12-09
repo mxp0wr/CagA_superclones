@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript and this repository."
+title: "CagA_superclones: 10x scRNA-seq and TCR-seq analysis of CagA-specific CD8 T cells (stomach to gut)"
+type: software
+authors:
+  - family-names: "Engelsberger"
+    given-names: "Veronika"
+    orcid: "https://orcid.org/0000-0002-5575-8850"
+    affiliation: "Institute for Medical Microbiology, Immunology and Hygiene, TUM School of Medicine and Health, Technical University of Munich, 81675 Munich, Germany"
+  - family-names: "Koch"
+    given-names: "Maximilian R. A."
+    orcid: "https://orcid.org/0000-0003-3865-079X"
+    affiliation: "Institute for Medical Microbiology, Immunology and Hygiene, TUM School of Medicine and Health, Technical University of Munich, 81675 Munich, Germany; Kinderklinik Muenchen Schwabing, TUM University Hospital, Department of Pediatrics, School of Medicine and Health, Technical University of Munich, 80804 Munich, Germany"
+  - family-names: "Hafner"
+    given-names: "Leon"
+    orcid: "https://orcid.org/0000-0002-2705-1727"
+    affiliation: "Data Science in Systems Biology, TUM School of Life Sciences, Technical University of Munich, 85354 Freising, Germany"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+doi: "10.5281/zenodo.24907405"
+repository-code: "https://github.com/mxp0wr/CagA_superclones"
+keywords:
+  - single-cell RNA sequencing
+  - TCR sequencing
+  - Helicobacter pylori
+  - CagA
+  - CD8 T cells
+  - colorectal cancer
+preferred-citation:
+  type: article
+  title: "Dissemination of CagA-specific CD8+ T cells from the stomach to the gut mucosa promotes H. pylori-associated colorectal carcinogenesis"
+  authors:
+    - family-names: "Engelsberger"
+      given-names: "Veronika"
+      orcid: "https://orcid.org/0000-0002-5575-8850"
+    - family-names: "Koch"
+      given-names: "Maximilian R. A."
+      orcid: "https://orcid.org/0000-0003-3865-079X"
+    - family-names: "Hafner"
+      given-names: "Leon"
+      orcid: "https://orcid.org/0000-0002-2705-1727"
+    - family-names: "Heiduk"
+      given-names: "Nicole"
+    - family-names: "Simeth"
+      given-names: "Leonard"
+    - family-names: "Ralser"
+      given-names: "Anna"
+    - family-names: "Huang"
+      given-names: "Boyang"
+    - family-names: "Gong"
+      given-names: "Ruolan"
+    - family-names: "Kuner"
+      given-names: "Anja"
+    - family-names: "Bauche"
+      given-names: "Alexandra"
+    - family-names: "Hochholzer"
+      given-names: "Anna"
+    - family-names: "Skerhut"
+      given-names: "Martin"
+    - family-names: "Hammel"
+      given-names: "Monika"
+    - family-names: "Vieth"
+      given-names: "Michael"
+    - family-names: "Stecher"
+      given-names: "Baerbel"
+    - family-names: "Busch"
+      given-names: "Dirk H."
+    - family-names: "Mejias-Luque"
+      given-names: "Raquel"
+    - family-names: "Gerhard"
+      given-names: "Markus"
+  journal: "bioRxiv"
+  year: 2026
+  doi: "10.64898/2026.12.03.768610"
+  url: "https://doi.org/10.64898/2026.12.03.768610"
+  notes: "Preprint. V.E. and M.R.A.K. contributed equally; R.M.-L. and M.G. are equally contributing senior authors."
