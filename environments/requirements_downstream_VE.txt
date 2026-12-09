@@ -1,0 +1,12 @@
+scanpy==1.11.5
+anndata==0.11.4
+numpy==2.2.5
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+seaborn==0.13.2
+leidenalg==0.11.0
+umap-learn==0.5.12
+numba==0.64.0
+h5py==3.16.0

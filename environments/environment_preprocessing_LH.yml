@@ -1,0 +1,34 @@
+# Environment for PREPROCESSING / QC / annotation (L.H.), primary and secondary cohort.
+#
+# Contains every package imported in */preprocessing/*.ipynb plus the runtime
+# dependencies those notebooks need. Lower bounds reflect the APIs the notebooks use.
+#
+# Recreate with:  conda env create -f environments/environment_preprocessing_LH.yml
+name: preprocessing_LH
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - pip
+  # core single-cell stack
+  - scanpy>=1.10          # sc.pp.scrublet (>=1.10), sc.external.pp.hashsolo
+  - anndata
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - tqdm
+  # runtime dependencies used by the notebooks
+  - leidenalg             # sc.tl.leiden
+  - python-igraph         # sc.tl.leiden
+  - umap-learn            # sc.tl.umap
+  - scikit-image          # sc.pp.scrublet (automatic doublet threshold)
+  - openpyxl              # pd.read_excel for the hashtag matrices
+  # Jupyter
+  - ipykernel
+  - jupyterlab
+  - pip:
+      - scirpy>=0.13      # AnnData-based AIRR API (ir.io.read_10x_vdj, ir.pp.index_chains)
+      - celltypist        # model Adult_Mouse_Gut.pkl, version v2
+      - muon              # imported in primary_cohort/preprocessing/03_celltypist.ipynb
