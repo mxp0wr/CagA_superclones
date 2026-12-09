@@ -32,6 +32,7 @@ Supporting folders:
 | `data/` | Where the data goes (the data itself is not in this repository) |
 | `metadata/` | Sample metadata and cell-hashing matrices |
 | `environments/` | Conda environment specifications |
+| `tcr_from_10x/` | Supplementary stand-alone script: clonotype-resolved TCR variable-region sequences from 10x V(D)J data |
 
 ## Data availability
 
@@ -59,11 +60,11 @@ conda env create -f environments/<file>.yml
 
 ## Author contributions
 
-| Contribution | Folders |
-|---|---|
-| Preprocessing, QC, cell-type annotation (both cohorts) | `*/preprocessing/` |
-| Primary cohort downstream analysis and figures | `primary_cohort/downstream/` |
-| Secondary cohort downstream analysis and figures | `secondary_cohort/downstream/` |
+|Author| Contribution | Folders |
+|---|---|---|
+|L.Hafner| Preprocessing, QC, cell-type annotation (both cohorts) | `*/preprocessing/` |
+|M.R.A.Koch| Primary cohort downstream analysis and figures & TCR Extraction | `primary_cohort/downstream/` `tcr_from_10x/` |
+|V.Engelsberger| Secondary cohort downstream analysis and figures | `secondary_cohort/downstream/` |
 
 See `CITATION.cff` for authors and affiliations.
 
@@ -82,4 +83,3 @@ colorectal carcinogenesis. *bioRxiv* (2026). https://doi.org/10.64898/2026.12.03
 ## License
 
 MIT License — see `LICENSE`.
-
