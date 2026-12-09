@@ -1,0 +1,6 @@
+sample,airr_path
+1M6M_CD4_M1,cellranger/10X_1_6M/RXN1/outs/airr_rearrangement.tsv
+1M6M_CD4_M2,cellranger/10X_1_6M/RXN2/outs/airr_rearrangement.tsv
+1M6M_CD8_M1,cellranger/10X_1_6M/RXN5/outs/airr_rearrangement.tsv
+3M_CD4_M1,cellranger/10X_3M_2/RXN1/outs/airr_rearrangement.tsv
+3M_CD8_M1,cellranger/10X_3M_2/RXN5/outs/airr_rearrangement.tsv
