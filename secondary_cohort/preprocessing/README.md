@@ -8,7 +8,9 @@ the CellRanger outputs (CellRanger itself is not part of this repository) and en
 
 ## Run order
 
-Run every notebook from its own folder; all paths are relative to the repository root.
+Run every notebook from its own folder. The paths inside the notebooks are written
+relative to the notebook's own folder and resolve to `data/` and `output/` at the
+repository root.
 Data is read from and written to `data/secondary_cohort/`, figures go to
 `output/secondary_cohort/`.
 
